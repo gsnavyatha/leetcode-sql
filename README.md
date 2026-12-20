@@ -34,3 +34,11 @@ and analytical querying.
 ## Language
 
 SQL
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Database
+|  |
+| ------- |
+| [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/gsnavyatha/leetcode-sql/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
+<!---LeetCode Topics End-->
